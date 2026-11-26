@@ -4,8 +4,8 @@ Section: metapackages
 Priority: optional
 Build-Depends: debhelper (>= 10)
 Standards-Version: 4.5.0.3
-Vcs-Browser: https://github.com/ArchieMeng/adaptation-sony-pdx206
-Vcs-Git: https://github.com/ArchieMeng/adaptation-sony-pdx206.git
+Vcs-Browser: https://github.com/Tinore257/adaptation-sony-pdx206
+Vcs-Git: git@github.com:Tinore257/adaptation-sony-pdx206.git
 
 Package: adaptation-sony-pdx206
 Architecture: all
