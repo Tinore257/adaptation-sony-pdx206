@@ -4,6 +4,7 @@ adaptation-sony-pdx206 (0.0.1+git202611110158.fb1b075.release) trixie; urgency=m
   * Add NetworkMamager PMF Workaround
   * Add config for persistent mac address
   * Update public key
+  * Add service to turn usb into host mode after boot
 
   [ ArchieMeng ]
   * Add changelogs and workflows
@@ -26,4 +27,3 @@ adaptation-sony-pdx206 (0.0.1+git202611110158.fb1b075.release) trixie; urgency=m
   * Enable FDE
 
  -- ArchieMeng <archiemeng@protonmail.com>  Sun, 02 Aug 2026 20:30:49 +0800
-
