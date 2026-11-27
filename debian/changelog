@@ -5,6 +5,7 @@ adaptation-sony-pdx206 (0.0.1+git202611110158.fb1b075.release) trixie; urgency=m
   * Add config for persistent mac address
   * Update public key
   * Add service to turn usb into host mode after boot
+  * Add service file
 
   [ ArchieMeng ]
   * Add changelogs and workflows
@@ -26,4 +27,4 @@ adaptation-sony-pdx206 (0.0.1+git202611110158.fb1b075.release) trixie; urgency=m
   * Create /mnt/idd and /mnt/rca for sony iddd daemon
   * Enable FDE
 
- -- ArchieMeng <archiemeng@protonmail.com>  Sun, 02 Aug 2026 20:30:49 +0800
+ -- Tinore257 <ti.re.onit@outlook.de>  Sun, 02 Aug 2026 20:30:49 +0800

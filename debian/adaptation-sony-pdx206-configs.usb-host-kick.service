@@ -1,0 +1,11 @@
+[Unit]
+Description=Force USB-C port back into host mode after Android switches it to device mode
+After=multi-user.target
+
+[Service]
+Type=Oneshot
+ExecStartPre=/bin/sleep 5
+ExecStart=/usr/bin/usb-host-kick
+
+[Install]
+WantedBy=multi-user.target
