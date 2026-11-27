@@ -2,3 +2,6 @@
 
 %:
 	dh $@
+
+override_dh_installsystemd:
+	dh_installsystemd -padaptation-sony-pdx206-configs --name=usb-host-kick usb-host-kick.service --no-start

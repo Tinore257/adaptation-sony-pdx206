@@ -2,5 +2,6 @@
 /etc/NetworkManager/conf.d
 /usr/share/keyrings
 /usr/lib/adaptation-sony-pdx206
+/usr/bin
 /mnt/idd
 /mnt/rca
